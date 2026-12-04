@@ -1,0 +1,2 @@
+Perque funcioni la web s'ha de ficar al XAMPP dintre la carpeta htdocs a una ruta semblant aquesta:
+C:\xampp\htdocs

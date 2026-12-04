@@ -1,0 +1,196 @@
+    body {
+        background-color: #1E90FF;
+        color: black;
+        font-family: sans-serif;
+        margin: 20px;
+        padding: 10px;
+    }
+
+    .control-manual{
+        background-color: #65c965;
+        padding: 20px;
+        border-radius: 30px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 850px;
+        margin: 0 auto;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        position: relative;
+        margin-bottom: 20px;
+    }
+    h1 {
+        color: white;
+        text-align: center;
+        font-family: Arial;
+    }
+    .boto-encendre {
+        background-color: #006400;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        transition: background-color 0.5s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .boto-apagar {
+        background-color: #8B0000;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        transition: background-color 0.5s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .boto-automatic {
+        background-color: #00008B;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        transition: background-color 0.5s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .boto-encendre, .boto-apagar, .boto-automatic {
+        position: relative;
+    }
+
+    .programar-reg {
+        background-color:rgb(207, 187, 74);
+        padding: 20px;
+        border-radius: 30px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 850px;
+        margin: 0 auto;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        position: relative;
+        margin-bottom: 20px;
+    }
+    
+    h2{
+        color: black;
+        font-size: 22px;
+        margin-bottom: 10px;
+        font-family: Arial;
+        text-align: center;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 15px;
+    }
+
+    input {
+        width: 90%;
+        padding: 8px;
+        border: 2px solid white;
+        border-radius: 8px;
+        font-size: 16px;
+        margin-top: 5px;
+    }
+
+    button {
+        background-color: green;
+        color: white;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+        margin-top: 15px;
+    }
+    input[type="time"]{
+        padding: 8px;
+        font-size: 16px;
+        border: 2px solidrgb(232, 238, 245);
+        border-radius: 8px;
+        background-color: #f0f0f0;
+        color: #333;
+        cursor: pointer;
+    }
+
+    .estadistiques {
+        background-color: #f4f4f4;
+        position: relative;
+        padding: 20px;
+        border-radius: 30px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 850px;
+        margin: 20px auto;
+        margin-top: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+    }
+
+    .ultima-humitat{
+        font-size: 15px;
+        color: #333;
+        margin-top: 10px;
+        text-align: left;
+    }
+    .ultim-registre{
+        font-size: 15px;
+        color: #333;
+        margin-top: 10px;
+        text-align: left;
+    }
+
+    .taula-humetat{
+        border: 1px solid;
+        width: 70%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        text-align: center;
+        table-layout: fixed;
+    }
+    .taula-humetat th, .taula-humetat td {
+        border: 1px solid black;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .historial-reg{
+        border: 1px solid;
+        width: 100%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        text-align: center;
+        table-layout: fixed;
+    }
+
+    .historial-reg th, .historial-reg td {
+        border: 1px solid black;
+        padding: 12px;
+        font-size: 16px;
+
+    }
+
+    .taula-programacio {
+        border: 1px solid;
+        width: 100%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        text-align: center;
+        table-layout: fixed;
+    }
+    .taula-programacio th, .taula-programacio td {
+        border: 1px solid black;
+        padding: 12px;
+        font-size: 16px;
+    }
+    .editar{
+        background-color: #03415e;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        transition: background-color 0.5s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .eliminar{
+        background-color: #8B0000;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        transition: background-color 0.5s ease-in-out;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
